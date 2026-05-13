@@ -1,0 +1,684 @@
+
+<h2 class="sr-only">Herbal Essences India — 30-day Instagram content calendar with shoot planner, production tracker, scripts, and captions</h2>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);font-size:14px;color:var(--color-text-primary)}
+.tabs{display:flex;gap:4px;padding:0 0 0 0;border-bottom:0.5px solid var(--color-border-tertiary);margin-bottom:1.5rem;flex-wrap:wrap}
+.tab{padding:8px 14px;font-size:13px;cursor:pointer;border:0.5px solid transparent;border-radius:var(--border-radius-md) var(--border-radius-md) 0 0;color:var(--color-text-secondary);background:transparent;transition:all 0.15s}
+.tab.active{border-color:var(--color-border-secondary);border-bottom-color:var(--color-background-primary);color:var(--color-text-primary);font-weight:500;background:var(--color-background-primary)}
+.tab:hover:not(.active){background:var(--color-background-secondary)}
+.panel{display:none}.panel.active{display:block}
+.card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1rem 1.25rem;margin-bottom:12px}
+.badge{display:inline-block;font-size:11px;font-weight:500;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.badge-shoot{background:#E1F5EE;color:#085041}
+.badge-edit{background:#FAEEDA;color:#633806}
+.badge-post{background:#E6F1FB;color:#0C447C}
+.badge-plan{background:#F1EFE8;color:#444441}
+.badge-rest{background:#FCEBEB;color:#791F1F}
+.badge-reel{background:#EEEDFE;color:#3C3489}
+.badge-carousel{background:#FBEAF0;color:#72243E}
+.badge-static{background:#EAF3DE;color:#27500A}
+.badge-story{background:#FAEEDA;color:#633806}
+.badge-b1{background:#E1F5EE;color:#085041}
+.badge-b2{background:#EEEDFE;color:#3C3489}
+.badge-b3{background:#E6F1FB;color:#0C447C}
+.badge-b4{background:#FBEAF0;color:#72243E}
+.badge-b5{background:#FAEEDA;color:#633806}
+.badge-b6{background:#EAF3DE;color:#27500A}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.metric{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px;text-align:center}
+.metric-val{font-size:22px;font-weight:500;display:block}
+.metric-lbl{font-size:12px;color:var(--color-text-secondary);display:block;margin-top:2px}
+.day-row{display:grid;grid-template-columns:44px 90px 70px 80px 80px 1fr 48px;gap:8px;align-items:center;padding:8px 12px;border-bottom:0.5px solid var(--color-border-tertiary);font-size:13px;cursor:pointer;transition:background 0.1s}
+.day-row:hover{background:var(--color-background-secondary)}
+.day-row:last-child{border-bottom:none}
+.day-num{font-weight:500;font-size:15px;color:var(--color-text-primary)}
+.day-date{color:var(--color-text-secondary);font-size:12px}
+.col-hdr{display:grid;grid-template-columns:44px 90px 70px 80px 80px 1fr 48px;gap:8px;padding:6px 12px;font-size:11px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.04em;border-bottom:0.5px solid var(--color-border-secondary);background:var(--color-background-secondary);border-radius:var(--border-radius-md) var(--border-radius-md) 0 0}
+.expand-btn{font-size:12px;color:var(--color-text-secondary);cursor:pointer;text-align:center;width:32px;height:28px;border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);display:flex;align-items:center;justify-content:center}
+.detail-row{display:none;padding:12px 16px 16px;background:var(--color-background-secondary);border-bottom:0.5px solid var(--color-border-tertiary)}
+.detail-row.open{display:block}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.detail-block{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:10px 12px}
+.detail-label{font-size:11px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:6px}
+.detail-text{font-size:13px;line-height:1.6;color:var(--color-text-primary)}
+.detail-full{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:10px 12px;margin-top:8px}
+.status-sel{font-size:12px;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:4px 8px;background:var(--color-background-primary);color:var(--color-text-primary);cursor:pointer}
+.section-title{font-size:16px;font-weight:500;margin-bottom:12px;color:var(--color-text-primary)}
+.shoot-block{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;margin-bottom:16px}
+.shoot-hdr{background:var(--color-background-secondary);padding:10px 14px;display:flex;align-items:center;gap:10px;border-bottom:0.5px solid var(--color-border-tertiary)}
+.shoot-items{padding:10px 14px}
+.shoot-item{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:0.5px solid var(--color-border-tertiary);font-size:13px}
+.shoot-item:last-child{border-bottom:none}
+.shoot-num{width:20px;height:20px;border-radius:50%;background:var(--color-background-info);color:var(--color-text-info);font-size:11px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.tracker-table{width:100%;border-collapse:collapse;font-size:13px}
+.tracker-table th{padding:8px 10px;text-align:left;font-size:11px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.04em;border-bottom:0.5px solid var(--color-border-secondary);background:var(--color-background-secondary)}
+.tracker-table td{padding:8px 10px;border-bottom:0.5px solid var(--color-border-tertiary);vertical-align:middle}
+.tracker-table tr:last-child td{border-bottom:none}
+.progress-bar{height:6px;background:var(--color-background-secondary);border-radius:3px;overflow:hidden;width:80px}
+.progress-fill{height:100%;background:#1D9E75;border-radius:3px;transition:width 0.3s}
+.bucket-card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:14px;margin-bottom:12px}
+.bucket-title{font-size:14px;font-weight:500;margin-bottom:6px}
+.bucket-desc{font-size:13px;color:var(--color-text-secondary);line-height:1.6;margin-bottom:10px}
+.idea-list{list-style:none}
+.idea-list li{font-size:13px;padding:4px 0;border-bottom:0.5px solid var(--color-border-tertiary);display:flex;gap:8px;line-height:1.5}
+.idea-list li:last-child{border-bottom:none}
+.idea-list li::before{content:"—";color:var(--color-text-secondary);flex-shrink:0}
+.filter-row{display:flex;gap:8px;margin-bottom:1rem;flex-wrap:wrap;align-items:center}
+.filter-btn{font-size:12px;padding:5px 12px;border:0.5px solid var(--color-border-secondary);border-radius:20px;cursor:pointer;background:transparent;color:var(--color-text-secondary);transition:all 0.15s}
+.filter-btn.on{background:var(--color-background-info);border-color:var(--color-border-info);color:var(--color-text-info)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--color-text-secondary);margin-bottom:12px}
+.legend-item{display:flex;align-items:center;gap:5px}
+.legend-dot{width:8px;height:8px;border-radius:50%}
+</style>
+
+<div style="padding:1rem 0">
+
+<div style="margin-bottom:1.5rem">
+  <div style="font-size:18px;font-weight:500;margin-bottom:4px">Herbal Essences India — 30-day content calendar</div>
+  <div style="font-size:13px;color:var(--color-text-secondary)">15 May – 13 June 2025 &nbsp;·&nbsp; Starts posting 15 May &nbsp;·&nbsp; 5-day bank ready from day 1</div>
+</div>
+
+<div class="grid4" style="margin-bottom:1.5rem">
+  <div class="metric"><span class="metric-val">30</span><span class="metric-lbl">Total days</span></div>
+  <div class="metric"><span class="metric-val">42</span><span class="metric-lbl">Content pieces</span></div>
+  <div class="metric"><span class="metric-val">5</span><span class="metric-lbl">Shoot days</span></div>
+  <div class="metric"><span class="metric-val">6</span><span class="metric-lbl">Content buckets</span></div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="switchTab('calendar')">Calendar</button>
+  <button class="tab" onclick="switchTab('shoots')">Shoot planner</button>
+  <button class="tab" onclick="switchTab('tracker')">Production tracker</button>
+  <button class="tab" onclick="switchTab('buckets')">Content buckets</button>
+  <button class="tab" onclick="switchTab('bank')">5-day bank</button>
+</div>
+
+<div id="tab-calendar" class="panel active">
+  <div class="filter-row">
+    <span style="font-size:12px;color:var(--color-text-secondary)">Filter:</span>
+    <button class="filter-btn on" onclick="filterCal('all',this)">All</button>
+    <button class="filter-btn" onclick="filterCal('Shoot',this)">Shoot days</button>
+    <button class="filter-btn" onclick="filterCal('Post',this)">Post days</button>
+    <button class="filter-btn" onclick="filterCal('Edit',this)">Edit days</button>
+    <button class="filter-btn" onclick="filterCal('Reel',this)">Reels</button>
+    <button class="filter-btn" onclick="filterCal('Carousel',this)">Carousels</button>
+  </div>
+  <div class="legend">
+    <span class="legend-item"><span class="legend-dot" style="background:#1D9E75"></span>Shoot</span>
+    <span class="legend-item"><span class="legend-dot" style="background:#EF9F27"></span>Edit</span>
+    <span class="legend-item"><span class="legend-dot" style="background:#378ADD"></span>Post</span>
+    <span class="legend-item"><span class="legend-dot" style="background:#888780"></span>Planning</span>
+  </div>
+  <div style="border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden">
+    <div class="col-hdr">
+      <span>Day</span><span>Date</span><span>Type</span><span>Format</span><span>Bucket</span><span>Topic</span><span></span>
+    </div>
+    <div id="cal-body"></div>
+  </div>
+</div>
+
+<div id="tab-shoots" class="panel">
+  <div class="section-title">Bulk shoot days — topics &amp; logistics</div>
+
+  <div class="shoot-block">
+    <div class="shoot-hdr">
+      <span class="badge badge-shoot">Shoot day 1</span>
+      <span style="font-weight:500;font-size:14px">Wednesday 14 May</span>
+      <span style="font-size:12px;color:var(--color-text-secondary);margin-left:auto">7 pieces · 3–4 hrs · Indoor, natural light</span>
+    </div>
+    <div class="shoot-items">
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">PROPS: All product range, raw botanicals (aloe, argan nuts, rose), glass bottles, white/cream fabric, clipboard with ingredient list</div>
+      <div class="shoot-item"><div class="shoot-num">1</div><div><strong>Reel · B4</strong> — "The KEW story: what botanical certification actually involves" · Talking head, 20s · <em>Talent: brand rep or content creator</em></div></div>
+      <div class="shoot-item"><div class="shoot-num">2</div><div><strong>Reel · B1</strong> — "Your shampoo might be making your hard water problem worse" · Talking head + product close-up, 18s</div></div>
+      <div class="shoot-item"><div class="shoot-num">3</div><div><strong>Reel · B3</strong> — "How to apply conditioner correctly for your hair type" · Hands demo on real hair, 35s</div></div>
+      <div class="shoot-item"><div class="shoot-num">4</div><div><strong>Carousel · B4</strong> — "90% natural origin vs 100% natural — why the second one is a lie" · Flat lay ingredient shots, 6 frames</div></div>
+      <div class="shoot-item"><div class="shoot-num">5</div><div><strong>Static · B4</strong> — KEW certification credibility grid post · Product + botanical flat lay</div></div>
+      <div class="shoot-item"><div class="shoot-num">6</div><div><strong>Story set</strong> — Ingredient poll (aloe vs argan), swipe-up routine quiz, BTS of shoot</div></div>
+      <div class="shoot-item"><div class="shoot-num">7</div><div><strong>Reel · B5</strong> — "Rating every Indian home remedy for hair — with actual science" · Talking head, 45s</div></div>
+    </div>
+  </div>
+
+  <div class="shoot-block">
+    <div class="shoot-hdr">
+      <span class="badge badge-shoot">Shoot day 2</span>
+      <span style="font-weight:500;font-size:14px">Wednesday 21 May</span>
+      <span style="font-size:12px;color:var(--color-text-secondary);margin-left:auto">6 pieces · 3 hrs · Real person with Indian hair</span>
+    </div>
+    <div class="shoot-items">
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">PROPS: Products, bathroom/vanity setup, raw onion, rice water jar, oil bottle, hard water test strip</div>
+      <div class="shoot-item"><div class="shoot-num">1</div><div><strong>Reel · B2</strong> — "Why your hair falls out more in October — the biology nobody explains" · Talking head, 22s</div></div>
+      <div class="shoot-item"><div class="shoot-num">2</div><div><strong>Reel · B2</strong> — "If you live in Delhi: your water is doing this every day" · Demo with hard water strip, 25s</div></div>
+      <div class="shoot-item"><div class="shoot-num">3</div><div><strong>Reel · B6</strong> — Real person before/after wash-day routine with Argan Oil range · 40s</div></div>
+      <div class="shoot-item"><div class="shoot-num">4</div><div><strong>Carousel · B3</strong> — "The right order to apply hair products — and why it matters" · Step-by-step flat lay, 5 frames</div></div>
+      <div class="shoot-item"><div class="shoot-num">5</div><div><strong>Reel · B5</strong> — "My hair on day 1 vs day 2 vs day 3 — and the real reason why" · Split screen, 20s</div></div>
+      <div class="shoot-item"><div class="shoot-num">6</div><div><strong>Story set</strong> — Hair type poll, "hard water city?" question sticker, product tutorial highlight</div></div>
+    </div>
+  </div>
+
+  <div class="shoot-block">
+    <div class="shoot-hdr">
+      <span class="badge badge-shoot">Shoot day 3</span>
+      <span style="font-weight:500;font-size:14px">Wednesday 28 May</span>
+      <span style="font-size:12px;color:var(--color-text-secondary);margin-left:auto">7 pieces · 3–4 hrs · Outdoor + indoor mix</span>
+    </div>
+    <div class="shoot-items">
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">PROPS: Products, greenery/botanical backdrop, monsoon mood styling, second real-hair talent</div>
+      <div class="shoot-item"><div class="shoot-num">1</div><div><strong>Reel · B2</strong> — "Monsoon is the worst month for hair — the biology of why" · Talking head outdoor, 20s</div></div>
+      <div class="shoot-item"><div class="shoot-num">2</div><div><strong>Reel · B1</strong> — "The difference between '100% natural' and 'natural origin' — and why honesty matters" · 18s</div></div>
+      <div class="shoot-item"><div class="shoot-num">3</div><div><strong>Reel · B3</strong> — "How to wash your hair properly — most people do step 3 wrong" · Demo, 30s</div></div>
+      <div class="shoot-item"><div class="shoot-num">4</div><div><strong>Carousel · B1</strong> — "What silicones actually do to your hair shaft over time" · Infographic-style, 5 frames</div></div>
+      <div class="shoot-item"><div class="shoot-num">5</div><div><strong>Reel · B6</strong> — Real person: "my colour-treated hair in Mumbai humidity — what actually works" · 35s</div></div>
+      <div class="shoot-item"><div class="shoot-num">6</div><div><strong>Static · B1</strong> — "0% silicones. Here's what we use instead." — Ingredient hero graphic</div></div>
+      <div class="shoot-item"><div class="shoot-num">7</div><div><strong>Story set</strong> — Monsoon hair quiz, "which hair concern?" poll, product CTA</div></div>
+    </div>
+  </div>
+
+  <div class="shoot-block">
+    <div class="shoot-hdr">
+      <span class="badge badge-shoot">Shoot day 4</span>
+      <span style="font-weight:500;font-size:14px">Wednesday 4 June</span>
+      <span style="font-size:12px;color:var(--color-text-secondary);margin-left:auto">6 pieces · 3 hrs · UGC-style, low production</span>
+    </div>
+    <div class="shoot-items">
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">PROPS: Products, minimal setup — authentic feel over polished. Phone camera acceptable.</div>
+      <div class="shoot-item"><div class="shoot-num">1</div><div><strong>Reel · B4</strong> — "We asked a botanist what 'natural origin' means in a formula — here's what they said" · Interview style, 30s</div></div>
+      <div class="shoot-item"><div class="shoot-num">2</div><div><strong>Reel · B5</strong> — "Every Indian girl before a family function in monsoon" · Relatable moment, 15s</div></div>
+      <div class="shoot-item"><div class="shoot-num">3</div><div><strong>Reel · B3</strong> — "The 60-second hair mask you can do while conditioner sits" · Real-time demo, 28s</div></div>
+      <div class="shoot-item"><div class="shoot-num">4</div><div><strong>Carousel · B2</strong> — "Why your hair is fine in the hills but destroyed in the city" · Visual science, 5 frames</div></div>
+      <div class="shoot-item"><div class="shoot-num">5</div><div><strong>Reel · B1</strong> — "Scalp smells bad by day 2 even after washing — here's why" · 20s talking head</div></div>
+      <div class="shoot-item"><div class="shoot-num">6</div><div><strong>Story set</strong> — Product demo stories, save-worthy routine tip, comment CTA</div></div>
+    </div>
+  </div>
+
+  <div class="shoot-block">
+    <div class="shoot-hdr">
+      <span class="badge badge-shoot">Shoot day 5</span>
+      <span style="font-weight:500;font-size:14px">Wednesday 11 June</span>
+      <span style="font-size:12px;color:var(--color-text-secondary);margin-left:auto">6 pieces · 2.5 hrs · Month closeout + evergreen</span>
+    </div>
+    <div class="shoot-items">
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">PROPS: Full range, testimonial-style setup, minimal props — focus on hair results</div>
+      <div class="shoot-item"><div class="shoot-num">1</div><div><strong>Reel · B6</strong> — Real person: 30-day routine result reveal · Before/after, 40s</div></div>
+      <div class="shoot-item"><div class="shoot-num">2</div><div><strong>Reel · B4</strong> — "What PETA cruelty-free certification actually involves" · 22s talking head</div></div>
+      <div class="shoot-item"><div class="shoot-num">3</div><div><strong>Reel · B2</strong> — "Post-monsoon hair fall — why October is the worst month and what to do" · 25s</div></div>
+      <div class="shoot-item"><div class="shoot-num">4</div><div><strong>Carousel · B3</strong> — "Pre-wash oiling: how long, how much, which oil — the actual answer" · 6 frames</div></div>
+      <div class="shoot-item"><div class="shoot-num">5</div><div><strong>Reel · B5</strong> — "What my mum swears by vs what the science says — hair edition" · 30s, light humour</div></div>
+      <div class="shoot-item"><div class="shoot-num">6</div><div><strong>Story set</strong> — Monthly wrap, audience Q&amp;A, next month teaser</div></div>
+    </div>
+  </div>
+</div>
+
+<div id="tab-tracker" class="panel">
+  <div class="section-title">Production tracker</div>
+  <div class="grid3" style="margin-bottom:1.5rem">
+    <div class="metric"><span class="metric-val" id="tr-total">42</span><span class="metric-lbl">Total pieces</span></div>
+    <div class="metric"><span class="metric-val" id="tr-scripted">0</span><span class="metric-lbl">Scripted</span></div>
+    <div class="metric"><span class="metric-val" id="tr-posted">0</span><span class="metric-lbl">Posted</span></div>
+  </div>
+  <div style="overflow-x:auto">
+  <table class="tracker-table" id="tracker-tbl">
+    <thead>
+      <tr>
+        <th>Day</th><th>Date</th><th>Format</th><th>Topic (short)</th><th>Bucket</th><th>Status</th><th>Progress</th>
+      </tr>
+    </thead>
+    <tbody id="tracker-body"></tbody>
+  </table>
+  </div>
+</div>
+
+<div id="tab-buckets" class="panel">
+  <div class="section-title">6 content buckets</div>
+  <div class="grid2">
+    <div class="bucket-card" style="border-top:3px solid #1D9E75">
+      <div class="bucket-title">B1 — "I didn't know that"</div>
+      <div class="badge badge-b1" style="margin-bottom:8px">Surprising facts · Saves</div>
+      <div class="bucket-desc">Counterintuitive science, ingredient truths, and category myths. Earns saves and DM shares. Trains algorithm to categorise you as haircare education.</div>
+      <ul class="idea-list">
+        <li>Hard water + sulphates = worse problem</li>
+        <li>What KEW certification actually checks</li>
+        <li>Why 90% natural origin &gt; 100% natural</li>
+        <li>Silicone coating vs true hair health</li>
+        <li>Scalp microbiome and day-2 smell</li>
+        <li>Why your hair cuticle opens in humidity</li>
+      </ul>
+    </div>
+    <div class="bucket-card" style="border-top:3px solid #7F77DD">
+      <div class="bucket-title">B2 — "This is my situation"</div>
+      <div class="badge badge-b2" style="margin-bottom:8px">Indian hair problems · Shares</div>
+      <div class="bucket-desc">Hyper-specific Indian hair concerns. When someone thinks "this is literally my hair", they share it. Most underserved bucket on the page currently.</div>
+      <ul class="idea-list">
+        <li>Hard water damage by city (Delhi, Mumbai, BLR)</li>
+        <li>Post-monsoon telogen effluvium (Oct hair fall)</li>
+        <li>Hair fine in hills, wrecked in city</li>
+        <li>Pollution + humidity compounding damage</li>
+        <li>Colour-treated hair in Indian climate</li>
+        <li>Scalp sweat in Indian summer</li>
+      </ul>
+    </div>
+    <div class="bucket-card" style="border-top:3px solid #378ADD">
+      <div class="bucket-title">B3 — "Show me how"</div>
+      <div class="badge badge-b3" style="margin-bottom:8px">Tutorials · Saves + follows</div>
+      <div class="bucket-desc">Step-by-step routines and how-tos. Most saved format on Instagram. Creates follow intent — there's always a next step to learn.</div>
+      <ul class="idea-list">
+        <li>How to wash hair properly (step 3 hook)</li>
+        <li>Conditioner application by hair type</li>
+        <li>Product layering order</li>
+        <li>Hard water wash routine</li>
+        <li>Pre-wash oiling — how long, how much</li>
+        <li>60-second mask while conditioner sits</li>
+      </ul>
+    </div>
+    <div class="bucket-card" style="border-top:3px solid #D4537E">
+      <div class="bucket-title">B4 — "Prove it"</div>
+      <div class="badge badge-b4" style="margin-bottom:8px">Transparency · Trust + brand equity</div>
+      <div class="bucket-desc">Your KEW story, PETA certification, ingredient sourcing. People forward credibility content to skeptical friends. This is your biggest differentiator.</div>
+      <ul class="idea-list">
+        <li>The KEW certification story (multi-part)</li>
+        <li>What a botanist says about your formula</li>
+        <li>Reading an ingredient list honestly</li>
+        <li>Why 0% silicones — and what replaces them</li>
+        <li>What PETA cruelty-free actually involves</li>
+        <li>Ingredient sourcing — argan origin story</li>
+      </ul>
+    </div>
+    <div class="bucket-card" style="border-top:3px solid #EF9F27">
+      <div class="bucket-title">B5 — "I feel seen"</div>
+      <div class="badge badge-b5" style="margin-bottom:8px">Relatable hair moments · Comments</div>
+      <div class="bucket-desc">Relatable content rooted in hair — not random humour. The meme instinct is right, the execution must stay within your brand territory to retain the right audience.</div>
+      <ul class="idea-list">
+        <li>Before family function in monsoon (hair panic)</li>
+        <li>Day 1 / Day 2 / Day 3 hair reality</li>
+        <li>Rating Indian home remedies with science</li>
+        <li>What my mum swears by vs what science says</li>
+        <li>Shampoo ingredient list reactions</li>
+        <li>"Chemical-free" — the impossible claim</li>
+      </ul>
+    </div>
+    <div class="bucket-card" style="border-top:3px solid #639922">
+      <div class="bucket-title">B6 — "Real people, real hair"</div>
+      <div class="badge badge-b6" style="margin-bottom:8px">UGC + results · Retention + trust</div>
+      <div class="bucket-desc">Real Indian women with real Indian hair textures. Problem → process → result. Product is mid-story, not the hero. The person and their hair is the story.</div>
+      <ul class="idea-list">
+        <li>Before/after wash day with Argan range</li>
+        <li>30-day routine result reveal</li>
+        <li>Colour-treated hair in humidity — what works</li>
+        <li>Curly/wavy hair routine walkthrough</li>
+        <li>Customer UGC amplification (weekly)</li>
+        <li>Nano-influencer collab result story</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:8px">
+    <div style="font-size:14px;font-weight:500;margin-bottom:10px">Format distribution guide</div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;font-size:13px">
+      <div><span class="badge badge-reel">Reel</span><div style="margin-top:6px;color:var(--color-text-secondary);font-size:12px">Discovery &amp; reach. 15–35s. Opens with person or hook text. Never a product shot.</div></div>
+      <div><span class="badge badge-carousel">Carousel</span><div style="margin-top:6px;color:var(--color-text-secondary);font-size:12px">Saves &amp; education. 5–7 slides. Visual science, routines, comparisons.</div></div>
+      <div><span class="badge badge-static">Static</span><div style="margin-top:6px;color:var(--color-text-secondary);font-size:12px">Brand identity. Quotes, ingredient callouts, credibility pillars. Not promotional.</div></div>
+      <div><span class="badge badge-story">Stories</span><div style="margin-top:6px;color:var(--color-text-secondary);font-size:12px">Daily engagement. Polls, quizzes, question stickers, BTS. 3–5 per day.</div></div>
+    </div>
+  </div>
+</div>
+
+<div id="tab-bank" class="panel">
+  <div class="section-title">5-day content bank — fully scripted, ready to post from 15 May</div>
+  <div id="bank-body"></div>
+</div>
+
+</div>
+
+<script>
+const STATUSES=['Idea','Scripted','Shot','Edited','Scheduled','Posted'];
+
+const DAYS=[
+  {d:1,date:'Thu 15 May',type:'Post',fmt:'Reel',bkt:'B4',topic:'KEW story: what botanical certification involves',bank:true},
+  {d:2,date:'Fri 16 May',type:'Post',fmt:'Carousel',bkt:'B1',topic:'90% natural origin vs 100% natural — the honest truth',bank:true},
+  {d:3,date:'Sat 17 May',type:'Post',fmt:'Static',bkt:'B4',topic:'KEW certification credibility anchor post',bank:true},
+  {d:4,date:'Sun 18 May',type:'Post',fmt:'Reel',bkt:'B2',topic:'Hard water damage by city — Delhi, Mumbai, Bengaluru',bank:true},
+  {d:5,date:'Mon 19 May',type:'Post',fmt:'Carousel',bkt:'B3',topic:'Right order to apply hair products — and why it matters',bank:true},
+  {d:6,date:'Tue 20 May',type:'Edit',fmt:'—',bkt:'—',topic:'Edit Shoot 2 content'},
+  {d:7,date:'Wed 21 May',type:'Shoot',fmt:'Multi',bkt:'B2+B5+B6',topic:'Shoot day 2 — Indian hair problems + real people'},
+  {d:8,date:'Thu 22 May',type:'Post',fmt:'Reel',bkt:'B3',topic:'How to wash your hair — most people get step 3 wrong'},
+  {d:9,date:'Fri 23 May',type:'Post',fmt:'Reel',bkt:'B5',topic:'My hair on day 1 vs day 2 vs day 3 — real reason'},
+  {d:10,date:'Sat 24 May',type:'Post',fmt:'Carousel',bkt:'B2',topic:'Why hair is fine in hills but destroyed back in city'},
+  {d:11,date:'Sun 25 May',type:'Post',fmt:'Reel',bkt:'B1',topic:'Your shampoo might be making hard water worse'},
+  {d:12,date:'Mon 26 May',type:'Post',fmt:'Reel',bkt:'B6',topic:'Real person: before/after wash day Argan Oil routine'},
+  {d:13,date:'Tue 27 May',type:'Edit',fmt:'—',bkt:'—',topic:'Edit Shoot 3 content'},
+  {d:14,date:'Wed 28 May',type:'Shoot',fmt:'Multi',bkt:'B1+B2+B3',topic:'Shoot day 3 — monsoon series + tutorials'},
+  {d:15,date:'Thu 29 May',type:'Post',fmt:'Reel',bkt:'B2',topic:'Monsoon is the worst month for hair — the biology'},
+  {d:16,date:'Fri 30 May',type:'Post',fmt:'Carousel',bkt:'B1',topic:'What silicones actually do to your hair shaft over time'},
+  {d:17,date:'Sat 31 May',type:'Post',fmt:'Reel',bkt:'B5',topic:'Rating Indian home remedies with actual science'},
+  {d:18,date:'Sun 1 Jun',type:'Post',fmt:'Static',bkt:'B1',topic:'0% silicones — here\'s what we use instead'},
+  {d:19,date:'Mon 2 Jun',type:'Post',fmt:'Reel',bkt:'B3',topic:'Conditioner application by hair type — you\'re doing it wrong'},
+  {d:20,date:'Tue 3 Jun',type:'Edit',fmt:'—',bkt:'—',topic:'Edit Shoot 4 content'},
+  {d:21,date:'Wed 4 Jun',type:'Shoot',fmt:'Multi',bkt:'B4+B5+B3',topic:'Shoot day 4 — botanist interview + relatable + UGC-style'},
+  {d:22,date:'Thu 5 Jun',type:'Post',fmt:'Reel',bkt:'B4',topic:'We asked a botanist what "natural origin" means in a formula'},
+  {d:23,date:'Fri 6 Jun',type:'Post',fmt:'Reel',bkt:'B5',topic:'Every Indian girl before a family function in monsoon'},
+  {d:24,date:'Sat 7 Jun',type:'Post',fmt:'Carousel',bkt:'B2',topic:'Post-monsoon hair fall — why October is the worst month'},
+  {d:25,date:'Sun 8 Jun',type:'Post',fmt:'Reel',bkt:'B3',topic:'60-second hair mask while conditioner sits'},
+  {d:26,date:'Mon 9 Jun',type:'Post',fmt:'Reel',bkt:'B1',topic:'Scalp smells bad by day 2 — here\'s why'},
+  {d:27,date:'Tue 10 Jun',type:'Edit',fmt:'—',bkt:'—',topic:'Edit Shoot 5 content'},
+  {d:28,date:'Wed 11 Jun',type:'Shoot',fmt:'Multi',bkt:'B6+B4+B5',topic:'Shoot day 5 — 30-day results + PETA story + month closeout'},
+  {d:29,date:'Thu 12 Jun',type:'Post',fmt:'Reel',bkt:'B6',topic:'30-day routine result reveal — real person'},
+  {d:30,date:'Fri 13 Jun',type:'Post',fmt:'Carousel',bkt:'B3',topic:'Pre-wash oiling — how long, how much, which oil'},
+];
+
+const BANK=[
+  {
+    d:1,date:'Thu 15 May',fmt:'Reel',bkt:'B4',topic:'KEW story: what botanical certification involves',
+    hook:'There are only a handful of haircare brands in the world certified by the Royal Botanic Gardens, Kew. We\'re one of them. Here\'s what that actually took.',
+    script:`[OPEN: Talent to camera, natural light, product visible but not hero]
+"Most brands say 'botanical'. Very few can prove it."
+[CUT: Close-up of botanical ingredient]
+"The Royal Botanic Gardens, Kew — one of the world's leading plant science institutions — don't just hand out certifications. They verify the botanical identity, quality, and integrity of every ingredient."
+[CUT: Back to talent]
+"That's what's in your bottle. Not a marketing claim. A scientific verification."
+[CUT: Product close, ingredient list visible]
+"0% silicones. 0% parabens. 90% natural origin. Kew certified."
+[END FRAME: Product range + tagline]`,
+    caption:`Most brands say botanical. We can prove it. 🌿
+
+The Royal Botanic Gardens, Kew doesn't certify haircare brands lightly. Their scientists verify the botanical identity and integrity of every ingredient in the formula — not just the label.
+
+That's what KEW certification means. Real plants. Verified science. Your hair gets the actual thing, not the idea of it.
+
+Which ingredient are you most curious about? Drop it below. 👇
+
+#HerbalEssencesIndia #KEWcertified #BotanicalHaircare #RealBotanicals #NaturalHaircare`,
+    notes:'Use Instagram\'s in-app royalty-free audio — "Nature/Calm" category. Keep under 22s. First frame must be talent face, not product.'
+  },
+  {
+    d:2,date:'Fri 16 May',fmt:'Carousel',bkt:'B1',topic:'90% natural origin vs 100% natural — the honest truth',
+    hook:'Every brand says "natural". Here\'s why "90% natural origin" is actually more honest than "100% natural" — and what the difference means for your hair.',
+    script:`SLIDE 1 (Hook): "Every brand claims 'natural'. Here's the one that's actually being honest with you."
+SLIDE 2: "'100% natural' — what it implies: nothing synthetic, straight from the earth."
+SLIDE 3: "The reality: preservatives keep your product safe. Emulsifiers keep it stable. Fragrance molecules give it that scent. None of these are 'natural' in the traditional sense. A brand claiming 100% natural is either lying or making a product that goes rancid in a week."
+SLIDE 4: "'90% natural origin' — what it actually means: 90% of ingredients are derived from plants, minerals, or water. The remaining 10% are safe, necessary, science-backed components."
+SLIDE 5: "This is the honest number. It's verifiable. It's what KEW certification checks."
+SLIDE 6 (CTA): "Save this. Next time you see '100% natural' on a haircare label, you'll know what to ask. 💾"`,
+    caption:`The label that's actually being honest with you might not be the one you expected. 🌿
+
+"100% natural" sounds better. But a formula that's genuinely safe and stable can't be 100% natural — preservatives and emulsifiers are necessary, and most aren't derived from plants.
+
+90% natural origin means 90% of what's in the bottle comes from plants, minerals, or water. The rest? Science-backed components that keep the formula safe and effective.
+
+That's the honest number. It's the one we use. It's what the Royal Botanic Gardens, Kew certifies.
+
+Save this for the next time you read a beauty label. 💾
+
+Which claim have you seen on a product that didn't add up? 👇`,
+    notes:'6 slides. Clean typographic layout, one stat per slide. Botanical flat lay on cover slide. Strong save hook on last slide.'
+  },
+  {
+    d:3,date:'Sat 17 May',fmt:'Static',bkt:'B4',topic:'KEW certification credibility anchor post',
+    hook:'Clean, single-image credibility post. Establishes brand authority for new profile visitors.',
+    script:`VISUAL: Product range flat lay with botanical elements (argan nuts, aloe leaf, rose petals). Clean white/cream surface. Brand colours.
+
+HEADLINE TEXT OVERLAY: "Certified by the Royal Botanic Gardens, Kew."
+SUBTEXT: "Because 'botanical' should mean something."
+
+No further copy on image.`,
+    caption:`Some things should mean exactly what they say. 🌿
+
+Botanical Haircare — certified by the Royal Botanic Gardens, Kew. Every ingredient verified. Every claim earned.
+
+90% natural origin. 0% silicones. 0% parabens. 0% colourants. PETA cruelty-free.
+
+This is what real botanicals look like in a formula.
+
+📍 Find us at the link in bio.
+
+#HerbalEssencesIndia #KEWcertified #CleanHaircare #RealBotanicals #CrueltyFree`,
+    notes:'Static grid post — designed for the profile aesthetic. No CTA to swipe or watch. Acts as a brand anchor in the grid. Post at 7–9 PM IST.'
+  },
+  {
+    d:4,date:'Sun 18 May',fmt:'Reel',bkt:'B2',topic:'Hard water damage by city — Delhi, Mumbai, Bengaluru',
+    hook:'If you live in Delhi, Mumbai, or Bengaluru, your tap water has a higher mineral content than most shampoos are designed for. Nobody\'s told you this.',
+    script:`[OPEN: Text on screen — "If you live in Delhi: your tap water is quietly destroying your hair. Here's the science."]
+[Talent to camera]
+"Most Indian cities have hard water. That means high calcium and magnesium mineral content."
+[CUT: Visual of mineral deposits, or close-up product]
+"When hard water mixes with standard shampoo — especially sulphate-based ones — it creates a mineral film on your hair shaft. That film blocks moisture from getting in."
+"Result: your hair feels clean but it's actually dry, brittle, and more prone to breakage."
+[CUT: Talent]
+"The fix isn't always expensive. But you need a formula that accounts for this — one that doesn't build up."
+[CUT: Product]
+"0% silicones means no additional coating. Real botanicals that work WITH your water, not against it."
+[TEXT: "Save this if you have hard water hair. 💾"]`,
+    caption:`Delhi. Mumbai. Bengaluru. Chennai. Hyderabad. If you live in any of these cities, hard water is a factor in your hair health that almost no brand talks about. 💧
+
+High mineral content + most shampoo formulas = mineral film build-up on the hair shaft. It blocks moisture. It causes brittleness. It makes your hair look dull even right after washing.
+
+The solution starts with knowing what's in your formula. 0% silicones means no additional build-up layered on top. Real botanical ingredients that don't coat — they nourish.
+
+Which city are you in? Does your hair struggle more than it should? Tell us below. 👇
+
+#HardWaterHair #IndianHaircare #HerbalEssencesIndia #HaircareIndia #MumbaiHair #DelhiHair`,
+    notes:'Strong India-specific SEO in caption. First frame must be text: "If you live in Delhi..." — NOT product. Under 28s. High share and DM potential.'
+  },
+  {
+    d:5,date:'Mon 19 May',fmt:'Carousel',bkt:'B3',topic:'Right order to apply hair products — and why it matters',
+    hook:'The order you apply your hair products changes what they actually do. Most people have it backwards.',
+    script:`SLIDE 1 (Hook): "The order you apply your hair products matters more than which products you use. Most people have it backwards."
+SLIDE 2: "Step 1 — Shampoo: cleanses the scalp and shaft. Apply to roots first, work down. Don't scrub the lengths."
+SLIDE 3: "Step 2 — Conditioner: mid-lengths to ends ONLY. Never the roots. Leave for 2–3 minutes minimum. This is the step most people rush."
+SLIDE 4: "Step 3 — Leave-in / oil (if using): apply to damp, towel-dried hair. Seals in the moisture from the conditioner."
+SLIDE 5: "Step 4 — Don't towel-rub. Pat dry or use a cotton t-shirt. Towel friction breaks the cuticle open."
+SLIDE 6 (Save slide): "Save this. Your hair will feel different by next wash day. 💾 — @herbalessencesindia"`,
+    caption:`The order matters. The technique matters. The rushing matters. 🌿
+
+Most people apply conditioner to roots (wrong), towel-rub after washing (wrong), and wonder why their hair feels rough an hour later.
+
+Here's the actual sequence — and why each step is placed where it is.
+
+Save this before your next wash day. 💾
+
+Which step were you doing wrong? Tell us below — we promise we won't judge 👇
+
+#HaircareRoutine #HairTips #WashDayRoutine #IndianHaircare #HerbalEssencesIndia #HairCareIndia`,
+    notes:'6 slides. Each slide = one clean step. Typography-led, no clutter. Save CTA on final slide. Strong follow intent — "I need to see the next routine tip."'
+  },
+];
+
+const statusColors={'Idea':'badge-plan','Scripted':'badge-b3','Shot':'badge-shoot','Edited':'badge-edit','Scheduled':'badge-b2','Posted':'badge-post'};
+const statuses={};
+DAYS.forEach(d=>{statuses[d.d]='Idea'});
+
+function bktBadge(b){
+  if(b.includes('B1'))return'badge-b1';
+  if(b.includes('B2'))return'badge-b2';
+  if(b.includes('B3'))return'badge-b3';
+  if(b.includes('B4'))return'badge-b4';
+  if(b.includes('B5'))return'badge-b5';
+  if(b.includes('B6'))return'badge-b6';
+  return'badge-plan';
+}
+
+function typeBadge(t){
+  if(t==='Shoot')return'badge-shoot';
+  if(t==='Edit')return'badge-edit';
+  if(t==='Post')return'badge-post';
+  if(t==='Plan')return'badge-plan';
+  return'badge-plan';
+}
+
+function fmtBadge(f){
+  if(f==='Reel')return'badge-reel';
+  if(f==='Carousel')return'badge-carousel';
+  if(f==='Static')return'badge-static';
+  if(f.includes('Story'))return'badge-story';
+  return'badge-plan';
+}
+
+function switchTab(id){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+let calFilter='all';
+function filterCal(f,btn){
+  calFilter=f;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  renderCal();
+}
+
+function renderCal(){
+  const body=document.getElementById('cal-body');
+  body.innerHTML='';
+  DAYS.forEach(day=>{
+    const show=calFilter==='all'||day.type.includes(calFilter)||day.fmt.includes(calFilter)||day.bkt.includes(calFilter);
+    if(!show)return;
+    const row=document.createElement('div');
+    row.className='day-row';
+    row.innerHTML=`
+      <span class="day-num">${day.d}</span>
+      <span class="day-date">${day.date}</span>
+      <span><span class="badge ${typeBadge(day.type)}">${day.type}</span></span>
+      <span>${day.fmt!=='—'?`<span class="badge ${fmtBadge(day.fmt)}">${day.fmt}</span>`:'<span style="color:var(--color-text-secondary)">—</span>'}</span>
+      <span>${day.bkt!=='—'?`<span class="badge ${bktBadge(day.bkt)}">${day.bkt}</span>`:'<span style="color:var(--color-text-secondary)">—</span>'}</span>
+      <span style="font-size:13px;color:var(--color-text-primary)">${day.topic}</span>
+      <span><button class="expand-btn" onclick="toggleDetail(${day.d})"><i class="ti ti-chevron-down" style="font-size:13px"></i></button></span>
+    `;
+    row.onclick=(e)=>{if(e.target.tagName!=='BUTTON'&&!e.target.closest('button'))toggleDetail(day.d)};
+    body.appendChild(row);
+    const det=document.createElement('div');
+    det.className='detail-row';
+    det.id=`det-${day.d}`;
+    if(day.type==='Shoot'){
+      det.innerHTML=`<div style="font-size:13px;color:var(--color-text-secondary)"><strong>Bulk shoot day.</strong> See the <em>Shoot planner</em> tab for full topic list, props, and logistics for this session.</div>`;
+    } else if(day.type==='Edit'){
+      det.innerHTML=`<div style="font-size:13px;color:var(--color-text-secondary)"><strong>Edit day.</strong> Process footage from previous shoot. Apply captions, pacing, audio. Deliver final files to scheduling queue.</div>
+      <div style="margin-top:8px"><label style="font-size:12px;color:var(--color-text-secondary)">Edit status: </label><select class="status-sel" onchange="updateStatus(${day.d},this.value)"><option>Pending</option><option>In progress</option><option>Done</option></select></div>`;
+    } else {
+      const bankItem=BANK.find(b=>b.d===day.d);
+      if(bankItem){
+        det.innerHTML=`
+          <div class="detail-grid">
+            <div class="detail-block">
+              <div class="detail-label">Hook / opening frame</div>
+              <div class="detail-text">${bankItem.hook}</div>
+            </div>
+            <div class="detail-block">
+              <div class="detail-label">Production notes</div>
+              <div class="detail-text">${bankItem.notes}</div>
+            </div>
+          </div>
+          <div class="detail-full">
+            <div class="detail-label">Full script</div>
+            <div class="detail-text" style="white-space:pre-line">${bankItem.script}</div>
+          </div>
+          <div class="detail-full" style="margin-top:8px">
+            <div class="detail-label">Caption (ready to copy)</div>
+            <div class="detail-text" style="white-space:pre-line">${bankItem.caption}</div>
+          </div>
+          <div style="margin-top:10px;display:flex;align-items:center;gap:10px">
+            <label style="font-size:12px;color:var(--color-text-secondary)">Status:</label>
+            <select class="status-sel" onchange="updateStatus(${day.d},this.value)">${STATUSES.map(s=>`<option>${s}</option>`).join('')}</select>
+          </div>`;
+      } else {
+        det.innerHTML=`
+          <div class="detail-grid">
+            <div class="detail-block">
+              <div class="detail-label">Topic</div>
+              <div class="detail-text">${day.topic}</div>
+            </div>
+            <div class="detail-block">
+              <div class="detail-label">Bucket</div>
+              <div class="detail-text">${day.bkt} — see Content Buckets tab for ideas and format guidance</div>
+            </div>
+          </div>
+          <div style="margin-top:10px;display:flex;align-items:center;gap:10px">
+            <label style="font-size:12px;color:var(--color-text-secondary)">Status:</label>
+            <select class="status-sel" onchange="updateStatus(${day.d},this.value)">${STATUSES.map(s=>`<option>${s}</option>`).join('')}</select>
+          </div>`;
+      }
+    }
+    body.appendChild(det);
+  });
+}
+
+function toggleDetail(id){
+  const det=document.getElementById(`det-${id}`);
+  if(det)det.classList.toggle('open');
+}
+
+function updateStatus(dayId,val){
+  statuses[dayId]=val;
+  renderTracker();
+}
+
+function renderTracker(){
+  const body=document.getElementById('tracker-body');
+  const postDays=DAYS.filter(d=>d.type==='Post'||d.type==='Shoot');
+  body.innerHTML='';
+  let scripted=0,posted=0;
+  postDays.forEach(day=>{
+    const s=statuses[day.d]||'Idea';
+    const idx=STATUSES.indexOf(s);
+    const pct=Math.round((idx/5)*100);
+    if(s!=='Idea')scripted++;
+    if(s==='Posted')posted++;
+    const tr=document.createElement('tr');
+    tr.innerHTML=`
+      <td style="font-weight:500">${day.d}</td>
+      <td style="color:var(--color-text-secondary);font-size:12px">${day.date}</td>
+      <td>${day.fmt!=='—'&&day.fmt!=='Multi'?`<span class="badge ${fmtBadge(day.fmt)}">${day.fmt}</span>`:'<span class="badge badge-shoot">Multi</span>'}</td>
+      <td style="font-size:12px;max-width:180px;line-height:1.4">${day.topic.length>50?day.topic.slice(0,47)+'...':day.topic}</td>
+      <td>${day.bkt!=='—'?`<span class="badge ${bktBadge(day.bkt)}">${day.bkt}</span>`:'—'}</td>
+      <td><select class="status-sel" onchange="updateStatus(${day.d},this.value)">${STATUSES.map(sv=>`<option${sv===s?' selected':''}>${sv}</option>`).join('')}</select></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div></td>
+    `;
+    body.appendChild(tr);
+  });
+  document.getElementById('tr-scripted').textContent=scripted;
+  document.getElementById('tr-posted').textContent=posted;
+}
+
+function renderBank(){
+  const body=document.getElementById('bank-body');
+  BANK.forEach(item=>{
+    const div=document.createElement('div');
+    div.className='card';
+    div.style.marginBottom='16px';
+    div.innerHTML=`
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
+        <span style="font-size:16px;font-weight:500">Day ${item.d} — ${item.date}</span>
+        <span class="badge ${fmtBadge(item.fmt)}">${item.fmt}</span>
+        <span class="badge ${bktBadge(item.bkt)}">${item.bkt}</span>
+      </div>
+      <div style="font-size:14px;font-weight:500;margin-bottom:10px;color:var(--color-text-primary)">${item.topic}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
+        <div class="detail-block">
+          <div class="detail-label">Hook / opening frame</div>
+          <div class="detail-text">${item.hook}</div>
+        </div>
+        <div class="detail-block">
+          <div class="detail-label">Production notes</div>
+          <div class="detail-text">${item.notes}</div>
+        </div>
+      </div>
+      <div class="detail-full" style="margin-bottom:10px">
+        <div class="detail-label">Full script</div>
+        <div class="detail-text" style="white-space:pre-line;font-size:13px">${item.script}</div>
+      </div>
+      <div class="detail-full">
+        <div class="detail-label">Caption — ready to post</div>
+        <div class="detail-text" style="white-space:pre-line;font-size:13px">${item.caption}</div>
+      </div>
+    `;
+    body.appendChild(div);
+  });
+}
+
+renderCal();
+renderTracker();
+renderBank();
+</script>
